@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://cicelyxc2t5ks"]
 
 [ext_resource type="Script" uid="uid://di8mudfk1r2ed" path="res://Objects/level_gate.gd" id="1_akh6b"]
+[ext_resource type="PackedScene" uid="uid://dpj4eult6r2dy" path="res://Objects/wall.tscn" id="2_qbe7k"]
 
 [sub_resource type="SphereShape3D" id="SphereShape3D_ryoya"]
 radius = 1.1399275
@@ -12,5 +13,9 @@ script = ExtResource("1_akh6b")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" unique_id=1230860053]
 shape = SubResource("SphereShape3D_ryoya")
+
+[node name="Wall" parent="." unique_id=1547815288 instance=ExtResource("2_qbe7k")]
+transform = Transform3D(1, 0, 0, 0, 0.81915206, 0.57357645, 0, -0.57357645, 0.81915206, -6.136116, 0, 0)
+frame = 3
 
 [connection signal="body_entered" from="Area3D" to="." method="_on_area_3d_body_entered"]

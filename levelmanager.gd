@@ -1,5 +1,8 @@
 extends Node
 
+var level_count: int = 0;
+var level: PackedScene = preload("res://level.tscn")
+
 class PlayerData:
 	var current_battery: float = 100.0
 	var scrap: int = 0
@@ -21,3 +24,7 @@ func save_player(player: Player_1):
 	player_data.current_battery = player.hurtbox.car_battery
 	player_data.scrap = player.scrap
 	player_data.gun_tier = player.gun.gun_tier
+
+func load_next_level():
+	level_count += 1;
+	get_tree().change_scene_to_packed(level)

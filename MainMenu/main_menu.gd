@@ -1,6 +1,6 @@
 extends Control
 
-@export var game_scene_uid: String = "uid://d4nkcgmjgirl5"
+@export var game_scene_uid: String = "uid://di02x8g5ukuir"
 
 func _ready() -> void:
 	get_tree().paused = false
