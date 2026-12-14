@@ -13,6 +13,8 @@ var rng: RandomNumberGenerator = RandomNumberGenerator.new()
 
 var ruined: bool = false
 
+signal died
+
 var velocity: Vector3 = Vector3(0,-1,0);
 
 # Called when the node edefault_2nters the scene tree for the first time.
@@ -37,6 +39,7 @@ func ruin_turret():
 	if turret:
 		turret.queue_free()
 	turret_sprite.play("ruined")
+	died.emit()
 	spawn_drops()
 
 func spawn_drops():

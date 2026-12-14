@@ -29,5 +29,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -50, 0, -17)
 [node name="Node3D" type="Node3D" parent="Enemies" unique_id=2055545933]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 87.442795, 0, 54.93985)
 
-[node name="LevelGate" parent="." unique_id=129769928 instance=ExtResource("7_5pxul")]
+[node name="LevelGate" parent="." unique_id=129769928 node_paths=PackedStringArray("level") instance=ExtResource("7_5pxul")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.371771, 0, -19.004906)
+level = NodePath("..")

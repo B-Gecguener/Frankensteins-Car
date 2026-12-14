@@ -11,10 +11,8 @@ func _ready() -> void:
 	timer.timeout.connect(reset)
 
 func blink():
-	print("blink")
 	modulate = Color(0.518, 0.518, 0.518, 0.718)
 	timer.start()
 
 func reset():
-	print("reset")
 	modulate = Color(1.0, 1.0, 1.0, 1.0)

@@ -19,6 +19,7 @@ func _ready() -> void:
 
 func _on_health_changed(current: float, max: float) -> void:
 	energy_health.value = current
+	energy_health.max_value = max
 
 func _on_player_died() -> void:
 	# died can fire more than once if further damage lands in the same frame.
