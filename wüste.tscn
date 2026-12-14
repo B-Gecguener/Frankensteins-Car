@@ -126,6 +126,7 @@ next_level = ExtResource("8_1lwex")
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1831138811]
 stream = ExtResource("9_1lwex")
+volume_db = 2.65
 autoplay = true
 parameters/looping = false
 
