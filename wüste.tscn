@@ -112,5 +112,5 @@ frame = 1
 transform = Transform3D(1, 0, 0, 0, 0.81915206, -0.57357645, 0, 0.57357645, 0.81915206, 0, -10.799183, 15.903632)
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Walls/StaticBody3D2" unique_id=1008363101]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.6499863, 2.7881317, 71.855515)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.6499863, 2.7881317, 70.49083)
 shape = SubResource("BoxShape3D_67f0n")
