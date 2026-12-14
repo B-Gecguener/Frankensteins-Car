@@ -28,7 +28,11 @@ func _ready() -> void:
 
 func _recalc_randomness() -> void:
 	get_tree().create_timer(1.0,false,true,false).timeout.connect(_recalc_randomness)
-	randomness = Vector3(rng.randf_range(0.0,8.0),0,rng.randf_range(0.0,8.0))
+	randomness = get_new_randomness()
+
+func get_new_randomness() -> Vector3:
+	var faktor: float = 12.0 / 1.0 + Levelmanager.level_count / 4.0
+	return Vector3(rng.randf_range(0.0,faktor),0,rng.randf_range(0.0,faktor))
 
 func _physics_process(delta: float) -> void:
 	if active:
@@ -52,6 +56,7 @@ func _physics_process(delta: float) -> void:
 func fire() -> void:
 	var bullet: Projectile = projectile.instantiate()
 	add_child(bullet)
+	bullet.hit_box.damage = 1.0 + Levelmanager.level_count / 2
 	if big_shoot:
 		big_shoot.pitch_scale = rng.randf_range(0.3,4);
 		big_shoot.play()
